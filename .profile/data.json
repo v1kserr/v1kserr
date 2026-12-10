@@ -1,5 +1,5 @@
 {
- "key": "cab76f57",
+ "key": "eceb4bed",
  "stars": 4,
  "contributions": 62,
  "repos": 4,
@@ -116,9 +116,13 @@
    {
     "c": 0,
     "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
     "today": true
    },
-   null,
    null,
    null
   ]

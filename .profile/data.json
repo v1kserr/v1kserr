@@ -1,25 +1,25 @@
 {
- "key": "d1c889b2",
+ "key": "ee08a0a7",
  "stars": 4,
- "contributions": 62,
+ "contributions": 65,
  "repos": 4,
  "followers": 0,
  "languages": [
   [
    "Python",
-   11959
+   179735
   ],
   [
    "HTML",
-   11586
+   94239
   ],
   [
    "CSS",
-   7055
+   26567
   ],
   [
    "JavaScript",
-   1383
+   23852
   ]
  ],
  "days": [
@@ -109,18 +109,22 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 3,
     "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 2
  },
  "pins": [],
@@ -140,7 +144,7 @@
    "text": "Форум от V1Team - Пока в разработке",
    "fork": false,
    "stars": 1,
-   "language": null,
+   "language": "Python",
    "topics": []
   },
   {

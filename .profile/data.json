@@ -1,5 +1,5 @@
 {
- "key": "cfd0d550",
+ "key": "97304811",
  "stars": 4,
  "contributions": 70,
  "repos": 4,
@@ -116,9 +116,13 @@
    {
     "c": 2,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 31,
     "today": true
    },
-   null,
    null,
    null
   ]

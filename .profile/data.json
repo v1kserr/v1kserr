@@ -1,13 +1,13 @@
 {
- "key": "c9c35530",
+ "key": "8b8a8fb3",
  "stars": 4,
- "contributions": 76,
+ "contributions": 83,
  "repos": 4,
  "followers": 0,
  "languages": [
   [
    "Python",
-   541744
+   659515
   ],
   [
    "HTML",
@@ -124,7 +124,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 7,
     "day": 1,
     "today": true
    },
@@ -132,19 +132,29 @@
   ]
  ],
  "streak": {
-  "current": 2,
-  "longest": 2
+  "current": 3,
+  "longest": 3
  },
  "pins": [],
  "all": [
   {
    "name": "V1Wifi",
    "url": "https://github.com/v1kserr/V1Wifi",
-   "text": "Создание фейковых точек доступа с помощью aircrack-ng (airbase-ng), сканирование Wi-Fi сетей (airodump-ng), отключение клиентов (aireplay-ng) и управление режимом мониторинга (airmon-ng) через единое CLI-меню на Python и Bash.",
+   "text": "Modular 802.11 Wi-Fi audit & administration suite with V1Wifi-UI web dashboard, WPS Pixie Dust auto-check, Handshake tools, and multi-distro installer",
    "fork": false,
    "stars": 1,
    "language": "Python",
-   "topics": []
+   "topics": [
+    "80211",
+    "aircrack-ng",
+    "linux",
+    "pixie-dust",
+    "python",
+    "security-audit",
+    "web-ui",
+    "wifi",
+    "wps"
+   ]
   },
   {
    "name": "V1Forum",
